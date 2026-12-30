@@ -15,8 +15,6 @@ I'm a developer in Istanbul who came from software testing. I like learning by b
 
 **[CevapAl](https://cevapal.com)** answers customers on WhatsApp and Instagram and books their appointments. Built with Next.js, Supabase, Redis and GPT-4o.
 
-**[Avukat Pusula](https://avukatpusula.com)** is a platform for a lawyers' association with about 4,000 members. It includes an AI legal assistant and semantic search over roughly 11 million court decisions.
-
 Most of my product and client code is private, so the repositories here are personal projects.
 
 ### What I've built and tried
