@@ -1,6 +1,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Emir Cihat Dege. Games, AI products and test automation. Curious about every part of software." width="100%"></picture>
 
-I'm a developer in Istanbul who came from software testing. I like learning by building, so I have tried most parts of software: games, web, mobile, AI, automation, testing and servers. Four of my mobile games are live on the App Store, and I run an AI appointment assistant called CevapAl. I'm looking for a junior role where I can keep learning and grow with a team for the long term.
+I'm a developer in Istanbul with a background in software testing. Software is changing fast, and I'm changing with it. When a new tool or idea appears, I learn it by building a real project, whether that's a game, a web or mobile app, an AI product, an automation or a server.
+
+That habit has already led to four mobile games on the App Store and CevapAl, an AI appointment assistant. I'm not stopping there. I keep starting new projects, and each one makes me a better developer than the last.
 
 [LinkedIn](https://www.linkedin.com/in/emir-cihat-dege) · [Dege Games](https://degegames.com) · [CevapAl](https://cevapal.com)
 
@@ -38,6 +40,8 @@ Most of my product and client code is private, so the repositories here are pers
 <summary><b>Türkçe</b></summary>
 <br>
 
-İstanbul'da yaşayan, yazılım testinden gelen bir geliştiriciyim. Yaparak öğrenmeyi ve kendimi geliştirmeyi seviyorum. Bu yüzden yazılımın birçok alanını denedim: oyun, web, mobil, yapay zeka, otomasyon, test ve sunucu tarafı. App Store'da yayında dört mobil oyunum var ve CevapAl adlı yapay zeka randevu asistanını geliştiriyorum. Öğrenmeye devam edeceğim ve uzun süre birlikte büyüyeceğim bir ekipte junior pozisyon arıyorum.
+İstanbul'da yaşayan, yazılım testinden gelen bir geliştiriciyim. Yazılım dünyası hızla değişiyor, ben de onunla birlikte değişiyorum. Yeni bir araç ya da fikir çıktığında onu gerçek bir proje geliştirerek öğreniyorum: oyun, web, mobil, yapay zeka, otomasyon ya da sunucu tarafı fark etmiyor.
+
+Bu alışkanlık şimdiden App Store'da dört mobil oyuna ve CevapAl adlı yapay zeka randevu asistanına dönüştü. Burada durmuyorum. Yeni projeler geliştirmeye devam ediyorum ve her proje beni bir öncekinden daha iyi bir geliştirici yapıyor.
 
 </details>
